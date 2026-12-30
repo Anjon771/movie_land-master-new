@@ -1,24 +1,20 @@
-# :closed_book: Movies Land
+# Before The Film
 
-### _Movies website using React !!_
+A cinema snack page where the popcorn is gone before the film starts as you scroll It works on phones and computers.
 
-### Link :link: https://rak-movies.netlify.app/
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-## Interface
-<img src="img.png" />
+## Run it
 
-## Run Locally
+Open `index.html` in a browser. There is nothing to install.
 
-  - Run This command `https://github.com/developer-rak/movie_land.git`
-  - You are now in the dev environment and you can play around
+## Change it
 
-## ✨ Features
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-  - Search any type of movie you'll find it
+This is a demo. Orders are not sent anywhere.
 
-## ⚙️ Tech Stack
-  - HTML5
-  - CSS
-  - React
-  - APIs (OMDB API for movies)
-  - Netlify
+## Source
+
+Based on Movies Land The page, styles and scripts were rewritten; the images come from the original.
